@@ -29,7 +29,7 @@ jackpot -k sample.key -c sample.crt -s helloworld
 
 If you want to host a web service in server, you should create a `cpio` archive, which contains all files in you website.
 
-The shell script on `doc/rootfs.sh` may assit you to do that.
+The shell script on `doc/rootfs.sh` may assist you to do that.
 
 Then, you could start server in this way:
 
